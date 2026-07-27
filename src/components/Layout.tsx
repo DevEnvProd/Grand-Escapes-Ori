@@ -19,7 +19,7 @@ export const Navbar = () => {
     { name: 'Destinations', path: '/destinations' },
     { name: 'Hotels', path: '/hotels' },
     { name: 'Dining', path: '/dining' },
-    { name: 'VIP', path: '/vip' },
+    { name: 'News', path: '/news' },
     { name: 'About', path: '/about' },
   ];
 
@@ -61,10 +61,10 @@ export const Navbar = () => {
             </Link>
           ))}
           <Link
-            to="/vip"
+            to="/news"
             className="bg-gold text-navy px-6 py-2 text-xs font-display font-bold tracking-widest uppercase hover:bg-white transition-colors"
           >
-            Platinum Access
+            Latest News
           </Link>
         </div>
 
@@ -97,11 +97,11 @@ export const Navbar = () => {
               </Link>
             ))}
             <Link
-              to="/vip"
+              to="/news"
               onClick={() => setIsOpen(false)}
               className="bg-gold text-navy px-6 py-3 text-center font-display font-bold tracking-widest uppercase"
             >
-              Platinum Access
+              Latest News
             </Link>
           </motion.div>
         )}
@@ -142,19 +142,20 @@ export const Footer = () => {
             <li><Link to="/destinations" className="hover:text-white transition-colors">Destinations</Link></li>
             <li><Link to="/hotels" className="hover:text-white transition-colors">Resort Reviews</Link></li>
             <li><Link to="/dining" className="hover:text-white transition-colors">Fine Dining</Link></li>
-            <li><Link to="/vip" className="hover:text-white transition-colors">VIP Experiences</Link></li>
+            <li><Link to="/news" className="hover:text-white transition-colors">Casino News</Link></li>
           </ul>
         </div>
 
         <div>
           <h4 className="font-display text-xs tracking-[0.2em] uppercase font-bold text-gold mb-6">Partners</h4>
           <ul className="space-y-4 text-sm text-white/60">
-            <li><a href="https://platinumcasino.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Platinum Casino</a></li>
+            <li><a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline font-bold text-gold">winbox</a></li>
+            <li><a href="https://winbox666my.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline font-bold text-gold">winbox666</a></li>
             <li><Link to="/about" className="hover:text-white transition-colors">Partnership Enquiries</Link></li>
-            <li><Link to="/about" className="hover:text-white transition-colors">Media Kit</Link></li>
           </ul>
         </div>
       </div>
+
 
       <div className="max-w-7xl mx-auto pt-10 border-t border-white/10 flex flex-col md:row justify-between items-center space-y-4 md:space-y-0">
         <p className="text-[10px] font-display tracking-widest uppercase text-white/40">

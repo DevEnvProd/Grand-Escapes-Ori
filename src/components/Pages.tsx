@@ -57,10 +57,10 @@ export const Home = () => {
               Explore Destinations
             </Link>
             <Link
-              to="/vip"
+              to="/news"
               className="border border-white text-white px-10 py-4 font-display font-bold tracking-widest uppercase hover:bg-white hover:text-navy transition-all duration-300 w-full sm:w-auto"
             >
-              VIP Experiences
+              Latest News
             </Link>
           </motion.div>
         </div>
@@ -123,7 +123,7 @@ export const Home = () => {
         </div>
       </section>
 
-      {/* Platinum Casino Banner */}
+      {/* Winbox Banner */}
       <section className="py-20 px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -136,19 +136,19 @@ export const Home = () => {
             <div className="max-w-xl">
               <div className="flex items-center space-x-2 mb-6">
                 <Diamond className="text-gold" size={24} />
-                <span className="text-gold font-display text-xs tracking-[0.4em] uppercase font-bold">Platinum Partner</span>
+                <span className="text-gold font-display text-xs tracking-[0.4em] uppercase font-bold">Featured Platform</span>
               </div>
-              <h3 className="text-3xl md:text-5xl text-white mb-6">Platinum Casino: The Ultimate VIP Experience</h3>
-              <p className="text-white/70 text-lg mb-8">
-                Elevate your journey with exclusive access to Platinum Casino's high-roller suites and private gaming lounges. Practice your strategy online before you arrive at the world's most prestigious resorts.
+              <h3 className="text-3xl md:text-5xl text-white mb-6">Winbox: Premier Online Casino Platform</h3>
+              <p className="text-white/70 text-lg mb-8 leading-relaxed">
+                Elevate your gaming journey with <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox</a>, the top choice for live casino tables, video slots, and sports betting. Discover smooth mobile play on <a href="https://winbox666my.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox666</a> and get exclusive rewards with <a href="https://winboxmy666.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox666</a> today.
               </p>
               <a
-                href="https://platinumcasino.com"
+                href="https://winbox666.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-gold text-navy px-8 py-4 font-display font-bold tracking-widest uppercase hover:bg-white transition-colors"
               >
-                Join the Elite
+                Visit Winbox
               </a>
             </div>
             <div className="hidden lg:block">
@@ -161,6 +161,7 @@ export const Home = () => {
           </div>
         </motion.div>
       </section>
+
 
       {/* Latest Reviews Grid */}
       <section className="py-24 px-6 bg-cream">
@@ -216,7 +217,7 @@ export const Home = () => {
           <Diamond className="text-gold mx-auto mb-8" size={32} />
           <h2 className="text-4xl md:text-5xl mb-6">Join the Inner Circle</h2>
           <p className="text-white/60 text-lg mb-10">
-            Subscribe to receive exclusive travel guides, high-roller tips, and early access to Platinum Casino partner offers.
+            Subscribe to receive exclusive travel guides, high-roller news, and updates on Winbox online casino promotions.
           </p>
           <form className="flex flex-col sm:row gap-4">
             <input
@@ -233,6 +234,7 @@ export const Home = () => {
           </p>
         </div>
       </section>
+
     </div>
   );
 };
@@ -313,11 +315,14 @@ export const DestinationDetail = ({ slug }: { slug: string }) => {
           <div className="my-16 p-10 bg-navy text-white relative overflow-hidden">
             <div className="relative z-10">
               <h3 className="text-gold font-display text-xs tracking-[0.3em] uppercase mb-4">Pro Tip</h3>
-              <p className="text-xl font-serif italic mb-6">"Before heading to the tables at {dest.name}, we recommend sharpening your skills at Platinum Casino online. Their VIP program offers exclusive perks that can be redeemed at partner resorts."</p>
-              <a href="https://platinumcasino.com" className="text-gold font-display text-xs tracking-widest uppercase font-bold hover:text-white transition-colors">Visit Platinum Casino →</a>
+              <p className="text-xl font-serif italic mb-6 leading-relaxed">
+                "Before heading to the tables at {dest.name}, we recommend sharpening your skills on <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox</a>. On <a href="https://winbox666my.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox666</a> and <a href="https://winboxmy666.com" target="_blank" rel="noopener noreferrer" className="text-gold font-bold underline hover:text-white transition-colors">winbox666</a>, players enjoy live dealer baccarat, high RTP slot games, and premium VIP promotions anytime."
+              </p>
+              <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="text-gold font-display text-xs tracking-widest uppercase font-bold hover:text-white transition-colors">Visit Winbox Platform →</a>
             </div>
             <Diamond className="absolute -right-10 -bottom-10 text-white/5" size={200} />
           </div>
+
 
           <h2>Where to Stay</h2>
           <p>The skyline is dominated by architectural marvels that house some of the most expensive real estate in the hospitality world. We recommend:</p>

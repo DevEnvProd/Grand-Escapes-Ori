@@ -42,3 +42,18 @@ export interface TravelTip {
   image: string;
   category: 'Guide' | 'Packing' | 'VIP';
 }
+
+export interface NewsArticle {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  content: string;
+  image: string;
+  date: string;
+  publishedAt: string;
+  author: string;
+  category: string;
+  readTime: string;
+}
+

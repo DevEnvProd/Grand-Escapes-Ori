@@ -156,69 +156,16 @@ export const HotelDetail = () => {
             </div>
 
             <div className="bg-gold p-8 text-navy">
-              <Diamond size={32} className="mb-6" />
-              <h4 className="text-2xl font-serif mb-4">Platinum Partner Offer</h4>
+              <Diamond size={32} className="mb-6 text-navy" />
+              <h4 className="text-2xl font-serif mb-4">Winbox Gaming Partner</h4>
               <p className="text-sm mb-6 leading-relaxed">
-                Grand Escapes readers receive a complimentary private lounge pass and $500 gaming credit when booking through our Platinum Casino link.
+                Elevate your resort stay with online casino games on <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="font-bold underline text-navy hover:text-white transition-colors">winbox</a>. Discover live baccarat and mobile slot games on <a href="https://winbox666my.com" target="_blank" rel="noopener noreferrer" className="font-bold underline text-navy hover:text-white transition-colors">winbox666</a> and claim instant bonuses with <a href="https://winboxmy666.com" target="_blank" rel="noopener noreferrer" className="font-bold underline text-navy hover:text-white transition-colors">winbox666</a>.
               </p>
-              <a href="https://platinumcasino.com" className="inline-block border-b-2 border-navy pb-1 font-display font-bold text-xs tracking-widest uppercase">
-                Claim Offer
+              <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="inline-block border-b-2 border-navy pb-1 font-display font-bold text-xs tracking-widest uppercase">
+                Explore Winbox
               </a>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export const VIP = () => {
-  return (
-    <div className="pt-32 pb-24 px-6">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-20">
-          <span className="text-gold font-display text-xs tracking-[0.4em] uppercase mb-4 block">The Inner Circle</span>
-          <h1 className="text-5xl md:text-7xl mb-8">VIP Experiences</h1>
-          <p className="text-charcoal/60 text-xl max-w-2xl mx-auto">
-            Access the inaccessible. From private jet charters to exclusive casino invitations, discover the world of high-roller luxury.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            className="bg-navy text-white p-12 flex flex-col justify-between h-[500px] relative overflow-hidden"
-          >
-            <div className="relative z-10">
-              <Crown className="text-gold mb-8" size={40} />
-              <h3 className="text-4xl mb-6">Platinum Casino VIP</h3>
-              <p className="text-white/60 text-lg mb-8 max-w-sm">
-                Join the world's most prestigious gaming community. Exclusive tournaments, personal hosts, and global resort perks await.
-              </p>
-              <a href="https://platinumcasino.com" className="inline-block bg-gold text-navy px-8 py-4 font-display font-bold tracking-widest uppercase hover:bg-white transition-colors">
-                Apply for Membership
-              </a>
-            </div>
-            <Diamond className="absolute -right-20 -bottom-20 text-white/5" size={400} />
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            className="bg-white border border-charcoal/10 p-12 flex flex-col justify-between h-[500px]"
-          >
-            <div>
-              <Zap className="text-gold mb-8" size={40} />
-              <h3 className="text-4xl mb-6 text-navy">Private Jet Charters</h3>
-              <p className="text-charcoal/60 text-lg mb-8 max-w-sm">
-                Arrive in style. Our partner network provides seamless door-to-resort transfers via the world's finest private aircraft.
-              </p>
-              <Link to="/about" className="inline-block border border-navy text-navy px-8 py-4 font-display font-bold tracking-widest uppercase hover:bg-navy hover:text-white transition-colors">
-                Inquire Now
-              </Link>
-            </div>
-          </motion.div>
         </div>
       </div>
     </div>
@@ -241,23 +188,24 @@ export const About = () => {
 
           <h2>Editorial Philosophy</h2>
           <p>
-            Founded in 2018, Grand Escapes has grown from a boutique newsletter into the world's premier authority on luxury travel. Our curators are seasoned travelers, former hospitality executives, and lifestyle experts who personally vet every destination we feature.
+            Founded in 2018, Grand Escapes has grown into a leading authority on luxury travel and high-end entertainment destinations. Our curators are seasoned travelers and hospitality experts who personally review every resort we feature.
           </p>
 
-          <h2>Our Partners</h2>
+          <h2>Featured Casino Partner</h2>
           <p>
-            We collaborate with world-class brands that share our commitment to excellence. Our primary partner, <strong>Platinum Casino</strong>, allows us to offer our readers exclusive access to high-roller experiences and VIP programs that are otherwise inaccessible to the general public.
+            We collaborate with leading online gaming operators. Our featured platform partner, <a href="https://winbox666.com" target="_blank" rel="noopener noreferrer" className="text-navy font-bold underline hover:text-gold transition-colors">winbox</a>, enables our readers to experience premier live casino tables, video slots, and sports wagering anytime, anywhere. Visit <a href="https://winbox666my.com" target="_blank" rel="noopener noreferrer" className="text-navy font-bold underline hover:text-gold transition-colors">winbox666</a> and <a href="https://winboxmy666.com" target="_blank" rel="noopener noreferrer" className="text-navy font-bold underline hover:text-gold transition-colors">winbox666</a> for exclusive sign-up rewards and instant payment processing.
           </p>
 
           <div className="my-16 p-12 border-2 border-gold text-center">
             <h3 className="mt-0">Work With Us</h3>
             <p>Are you a luxury resort or high-end service provider? We are always looking for exceptional partners to feature in our guides.</p>
-            <a href="mailto:partnerships@grandescapes.com" className="inline-block bg-navy text-white px-10 py-4 font-display font-bold tracking-widest uppercase hover:bg-gold transition-colors">
+            <Link to="/about" className="inline-block bg-navy text-white px-10 py-4 font-display font-bold tracking-widest uppercase hover:bg-gold transition-colors">
               Contact Partnerships
-            </a>
+            </Link>
           </div>
         </div>
       </div>
     </div>
   );
 };
+
